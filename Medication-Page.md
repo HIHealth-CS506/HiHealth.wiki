@@ -1,1 +1,1 @@
-![](https://i.ibb.co/Dk4pVP6/Medicine.png)
+![](https://i.ibb.co/vQsQkdc/Medicine.png)
